@@ -253,7 +253,7 @@ button{cursor:pointer;background:none;border:none;padding:0}
 /* glisser une recette vers la droite : « Rebelotte », ses ingrédients reviennent aux courses */
 .tile::before{
   content:"Rebelotte 🃏";position:absolute;inset:0;display:flex;align-items:center;padding-left:18px;
-  background:var(--accent);color:var(--surface);font-weight:700;font-size:17px;opacity:0;
+  background:var(--accent);color:var(--surface);font-weight:700;font-size:17px;opacity:0;pointer-events:none;
 }
 .tile.swiping::before{opacity:1}
 .tile.swiping > button{background:var(--surface);position:relative;z-index:1;transform:translateX(var(--dx,0px))}
